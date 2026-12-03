@@ -12,7 +12,7 @@ publication/             Publication file: chunking, theme, brand logo, version 
 assets/                  Logos and favicons
 source/
   main.ptx               Document root; XIncludes every section below
-  course-vars.ent        Per-course entities (see below)
+  course-vars.xml        Per-course values (see below)
   docinfo.ptx            External asset directory
   frontmatter.ptx        Author, copyright, license
   contact_information/   Instructor info, office hours, email etiquette
@@ -26,7 +26,11 @@ source/
 
 ## Course details
 
-Most per-course details are entities in [`source/course-vars.ent`](source/course-vars.ent): the course number, section, term and year; the instructor's name and contact information; the department and institution; the textbook title and author; and the drop-with-a-`W` deadline. Each value is reused everywhere its entity appears, so changing it in one place updates every section.
+Most per-course details are defined in [`source/course-vars.xml`](source/course-vars.xml), which the publication file names as its customizations file: the course number, section, term and year; the instructor's name and contact information; the department and institution; the textbook title and author; and the drop-with-a-`W` deadline.
+
+Each value is a `<custom name="...">` element, and PreTeXt substitutes it for every `<custom ref="..."/>` in the source, so editing it in one place updates every section that references it.
+A value may contain markup; for example, `website` holds a complete `<url>` element, since a custom value cannot be used inside an attribute.
+To add a value, add a `<custom name="...">` to `course-vars.xml` and reference it with `<custom ref="..."/>`.
 
 The textbook is David Austin's [*Understanding Linear Algebra*](https://understandinglinearalgebra.org/ula.html), which is free online. The links to it are in [`course_policies/textbook.ptx`](source/course_policies/textbook.ptx).
 

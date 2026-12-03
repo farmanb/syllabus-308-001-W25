@@ -1,14 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE article [
-  <!ENTITY % coursevars SYSTEM "../course-vars.ent">
-  %coursevars;
-]>
 <subsection xml:id="textbook" label="textbook">
   <title>Textbook</title>
   <assemblage xml:id="required_textbook">
     <title>Required Textbook</title>
     <p>
-      <pubtitle>&book;</pubtitle> by &author;.
+      <pubtitle><custom ref="book"/></pubtitle> by <custom ref="author"/>.
       This textbook is freely available in
       <url href="https://understandinglinearalgebra.org/ula.html" visual="understandinglinearalgebra.org/ula.html"><init>HTML</init> format</url>
       and in <url href="https://scholarworks.gvsu.edu/books/26/" visual="scholarworks.gvsu.edu/books/26"><init>PDF</init> format</url>.

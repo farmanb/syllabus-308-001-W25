@@ -8,7 +8,7 @@
   </common>
 
   <!-- directories are relative to the main source PreTeXt file -->
-  <source>
+  <source customizations="course-vars.xml">
     <!-- The external directory is declared in source/docinfo.ptx -->
     <directories generated="../generated-assets"/>
     <!-- Version flags -->
