@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<section xml:id="standards" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="standards" label="standards" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Standards</title>
-  <!-- Linear Algbera -->
-  <xi:include href="./se.ptx" />
-  <xi:include href="./vm.ptx" />
-  <xi:include href="./ib.ptx" />
-  <xi:include href="./et.ptx" />
-  <xi:include href="./or.ptx" />
+  <introduction>
+    <p>
+      The standards below represent the content that you are expected to master by the end of the course.
+    </p>
+  </introduction>
+  <xi:include href="01.ptx" />
+  <xi:include href="02.ptx" />
+  <xi:include href="03.ptx" />
+  <xi:include href="04.ptx" />
+  <xi:include href="05.ptx" />
 </section>

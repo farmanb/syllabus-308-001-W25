@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<subsection xml:id="orthogonality">
+<subsection xml:id="standard_group_5" label="standard_group_5">
   <title>Orthogonality (OR)</title>
 
-  <subsubsection xml:id="orthogonality_1">
+  <subsubsection xml:id="standard_group_5-1" label="standard_group_5-1">
     <title>Orthogonality 1</title>
-    <assemblage>
+    <assemblage xml:id="standard_group_5-1_can">
       <title>I can..</title>
       <p>
 	<ul>
@@ -25,9 +25,9 @@
     </assemblage>
   </subsubsection>
 
-  <subsubsection xml:id="orthogonality_2">
+  <subsubsection xml:id="standard_group_5-2" label="standard_group_5-2">
     <title>Orthogonality 2</title>
-    <assemblage>
+    <assemblage xml:id="standard_group_5-2_can">
       <title>I can..</title>
       <p>
 	<ul>
@@ -45,9 +45,9 @@
     </assemblage>
   </subsubsection>
 
-  <subsubsection xml:id="orthogonality_3">
+  <subsubsection xml:id="standard_group_5-3" label="standard_group_5-3">
     <title>Orthogonality 3</title>
-    <assemblage>
+    <assemblage xml:id="standard_group_5-3_can">
       <title>I can..</title>
       <p>
 	<ul>
@@ -62,9 +62,9 @@
     </assemblage>
   </subsubsection>
 
-  <subsubsection xml:id="orthogonality_4">
+  <subsubsection xml:id="standard_group_5-4" label="standard_group_5-4">
     <title>Orthogonality 4</title>
-    <assemblage>
+    <assemblage xml:id="standard_group_5-4_can">
       <title>I can..</title>
       <p>
 	<ul>

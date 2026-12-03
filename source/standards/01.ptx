@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<subsection xml:id="systems_of_equations">
+<subsection xml:id="standard_group_1" label="standard_group_1">
   <title>Systems of Equations (SE)</title>
-  <subsubsection xml:id="systems_of_equations_1">
+  <subsubsection xml:id="standard_group_1-1" label="standard_group_1-1">
     <title>Systems of Equations 1</title>
-    <assemblage>
+    <assemblage xml:id="standard_group_1-1_can">
       <title>I can..</title>
       <p>
 	<ul>
@@ -24,9 +24,9 @@
     </assemblage>
   </subsubsection>
 
-  <subsubsection xml:id="systems_of_equations_2">
+  <subsubsection xml:id="standard_group_1-2" label="standard_group_1-2">
     <title>Systems of Equations 2</title>
-    <assemblage>
+    <assemblage xml:id="standard_group_1-2_can">
       <title>I can..</title>
       <p>
 	<ul>

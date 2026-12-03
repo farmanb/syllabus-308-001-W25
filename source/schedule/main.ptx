@@ -1,23 +1,152 @@
 <?xml version="1.0" encoding="utf-8"?>
-<section xml:id="schedule" xmlns:xi="http://www.w3.org/2001/XInclude">
+<section xml:id="schedule" label="schedule">
   <title>Schedule</title>
-  <!-- Linear Algebra -->
-  <xi:include href="week01.ptx"/>
-  <xi:include href="week02.ptx"/>
-  <xi:include href="week03.ptx"/>
-  <xi:include href="week04.ptx"/>
-  <xi:include href="week05.ptx"/>
-  <xi:include href="week06.ptx"/>
-  <xi:include href="week07.ptx"/>
-  <xi:include href="week08.ptx"/>
-  <xi:include href="week09.ptx"/>
-  <xi:include href="week10.ptx"/>
-  <xi:include href="week11.ptx"/>
-  <conclusion>
-    <warning>
-      <p>
-	The instructor reserves the right to modify the schedule as needed.
-      </p>
-    </warning>
-  </conclusion>
+  <table xml:id="schedule-table">
+    <title>Weekly Schedule (the instructor reserves the right to modify the schedule as needed)</title>
+    <tabular width="100%" halign="left" valign="top" top="minor">
+      <col width="17%"/>
+      <col width="83%"/>
+      <row header="yes" bottom="medium">
+        <cell>Date</cell>
+        <cell>Topic</cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Dec 4</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-expect.html" visual="">1.1 What we can expect</url></p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Dec 6</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-finding-solutions.html" visual="">1.2 Finding solutions to linear systems</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Dec 9</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-sage-introduction.html" visual="">1.3 Computations with Sage</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Dec 11</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-pivots.html" visual="">1.4 Pivots and their influence on solution spaces</url></p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Dec 13</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-vectors-lin-combs.html" visual="">2.1 Vectors and Linear Combinations</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Dec 16</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-matrices-lin-combs.html" visual="">2.2 Matrix multiplication and linear combinations</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Dec 18</cell>
+        <cell>
+          <line><url href="https://understandinglinearalgebra.org/sec-matrices-lin-combs.html" visual="">2.2 Matrix multiplication and linear combinations</url></line>
+          <line><url href="https://understandinglinearalgebra.org/sec-span.html" visual="">2.3 The span of a set of vectors</url></line>
+        </cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Dec 20</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-span.html" visual="">2.3 The span of a set of vectors</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Jan 6</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-linear-dep.html" visual="">2.4 Linear independence</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Jan 8</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-linear-trans.html" visual="">2.5 Matrix transformations</url></p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Jan 10</cell>
+        <cell><p><alert>Classes Cancelled (Rain).</alert></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Jan 13</cell>
+        <cell><p><alert>Reassessment 1</alert></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Jan 15</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-matrix-inverse.html" visual="">3.1 Invertibility</url></p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Jan 17</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-bases.html" visual="">3.2 Bases and coordinate systems</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Jan 20</cell>
+        <cell><p><alert>Martin Luther King Jr. Day (No Classes)</alert></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Jan 22</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-determinants.html" visual="">3.4 Determinants</url></p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Jan 24</cell>
+        <cell>
+          <line><url href="https://understandinglinearalgebra.org/sec-determinants.html" visual="">3.4 Determinants</url></line>
+          <line><url href="https://understandinglinearalgebra.org/sec-subspaces.html" visual="">3.5 Subspaces</url></line>
+        </cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Jan 27</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-eigen-intro.html" visual="">4.1 An introduction to eigenvalues and eigenvectors</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Jan 29</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-eigen-find.html" visual="">4.2 Finding eigenvalues and eigenvectors</url></p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Jan 31</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-eigen-diag.html" visual="">4.3 Diagonalization, similarity, and powers of a matrix</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Feb 3</cell>
+        <cell><p><alert>Reassessment 2</alert></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Feb 5</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-dot-product.html" visual="">6.1 The dot product</url></p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Feb 7</cell>
+        <cell>
+          <line><alert>Last day to drop courses or resign with <q>W</q> grades</alert></line>
+          <line><url href="https://understandinglinearalgebra.org/sec-transpose.html" visual="">6.2 Orthogonal complements and the matrix transpose</url></line>
+        </cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Feb 10</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-transpose.html" visual="">6.2 Orthogonal complements and the matrix transpose</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Feb 12</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-orthogonal-bases.html" visual="">6.3 Orthogonal bases and projections</url></p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Feb 14</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-orthogonal-bases.html" visual="">6.3 Orthogonal bases and projections</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Feb 17</cell>
+        <cell><p><url href="https://understandinglinearalgebra.org/sec-gram-schmidt.html" visual="">6.4 Finding orthogonal bases</url></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Feb 19</cell>
+        <cell><p><alert>Review</alert></p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Feb 21</cell>
+        <cell><p><alert>Reassessment 3</alert></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Mon, Feb 24</cell>
+        <cell><p><alert>Review</alert></p></cell>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Feb 26</cell>
+        <cell><p><alert>Final Reassessment</alert></p></cell>
+      </row>
+      <row bottom="major">
+        <cell>Thu, Feb 27</cell>
+        <cell><p><alert>Last Day of Classes</alert></p></cell>
+      </row>
+    </tabular>
+  </table>
 </section>

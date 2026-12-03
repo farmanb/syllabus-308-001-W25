@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<subsection xml:id="non-discrimination">
+<subsection xml:id="non-discrimination" label="non-discrimination">
   <title>Non-Discrimination</title>
   <p>
     Louisiana Tech University is committed to the principle of providing the opportunity for learning and development of all qualified citizens without regard to race, color, national origin, religion, age, sex, sexual orientation, marital status, or disability.
     Persons with concerns may contact the Louisiana Tech Director of Title IX Compliance:
   </p>
   
-  <assemblage>
+  <assemblage xml:id="title_ix_contact">
     <p>
       <dl>
 	<li>
@@ -35,7 +35,7 @@
     Persons with concerns may contact the Section 504 Coordinator:
   </p>
 
-  <assemblage>
+  <assemblage xml:id="section_504_contact">
 
     <p>
       <dl>
@@ -45,15 +45,15 @@
 	  <p>Annie Jantz</p>
 	</li>
 	<li>
-	  <title>Phone:</title>
+	  <title>Phone</title>
 	  <p>318.257.2445</p>
 	</li>
 	<li>
-	  <title>Office:</title>
+	  <title>Office</title>
 	  <p>Division of Student Affairs; Keeny Hall 305</p>
 	</li>
  	<li>
-	  <title>Email:</title>
+	  <title>Email</title>
 	  <p><email>ajantz@latech.edu</email></p>
 	</li>
       </dl>

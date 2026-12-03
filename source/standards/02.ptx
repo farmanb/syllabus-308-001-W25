@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<subsection xml:id="vectors-and_matrices">
+<subsection xml:id="standard_group_2" label="standard_group_2">
   <title>Vectors and Matrices (VM)</title>
-  <subsubsection xml:id="vectors-and_matrices_1">
+  <subsubsection xml:id="standard_group_2-1" label="standard_group_2-1">
     <title>Vectors and Matrices 1</title>
-    <assemblage>
+    <assemblage xml:id="standard_group_2-1_can">
       <title>I can..</title>
       <p>
 	<ul>
@@ -24,9 +24,9 @@
     </assemblage>
   </subsubsection>
 
-  <subsubsection xml:id="vectors-and_matrices_2">
+  <subsubsection xml:id="standard_group_2-2" label="standard_group_2-2">
     <title>Vectors and Matrices 2</title>
-    <assemblage>
+    <assemblage xml:id="standard_group_2-2_can">
       <title>I can..</title>
       <p>
 	<ul>
@@ -55,9 +55,9 @@
     </assemblage>
   </subsubsection>
 
-  <subsubsection xml:id="vectors-and_matrices_3">
+  <subsubsection xml:id="standard_group_2-3" label="standard_group_2-3">
     <title>Vectors and Matrices 3</title>
-    <assemblage>
+    <assemblage xml:id="standard_group_2-3_can">
       <title>I can..</title>
       <p>
 	<ul>
@@ -78,9 +78,9 @@
     </assemblage>
   </subsubsection>
 
-  <subsubsection xml:id="vectors-and_matrices_4">
+  <subsubsection xml:id="standard_group_2-4" label="standard_group_2-4">
     <title>Vectors and Matrices 4</title>
-    <assemblage>
+    <assemblage xml:id="standard_group_2-4_can">
       <title>I can..</title>
       <p>
 	<ul>
@@ -95,9 +95,9 @@
     </assemblage>
   </subsubsection>
   
-  <subsubsection xml:id="vectors-and_matrices_5">
+  <subsubsection xml:id="standard_group_2-5" label="standard_group_2-5">
     <title>Vectors and Matrices 5</title>
-    <assemblage>
+    <assemblage xml:id="standard_group_2-5_can">
       <title>I can..</title>
       <p>
 	<ul>

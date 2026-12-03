@@ -1,15 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
-<subsection xml:id="textbook">
+<!DOCTYPE article [
+  <!ENTITY % coursevars SYSTEM "../course-vars.ent">
+  %coursevars;
+]>
+<subsection xml:id="textbook" label="textbook">
   <title>Textbook</title>
-  <assemblage>
+  <assemblage xml:id="required_textbook">
     <title>Required Textbook</title>
     <p>
-      The required text for this course is
-      <pubtitle>Understanding Linear Algebra</pubtitle> by David Austin.
-      This textbook is freely available in 
+      <pubtitle>&book;</pubtitle> by &author;.
+      This textbook is freely available in
       <url href="https://understandinglinearalgebra.org/ula.html" visual="understandinglinearalgebra.org/ula.html"><init>HTML</init> format</url>
-      and in <url href="https://scholarworks.gvsu.edu/books/26/"><init>PDF</init> format.</url>
-      If you so desire, you may also obtain a <url href="https://www.619wreath.com/ula.html">low-cost print version.</url>
+      and in <url href="https://scholarworks.gvsu.edu/books/26/" visual="scholarworks.gvsu.edu/books/26"><init>PDF</init> format</url>.
+      If you so desire, you may also obtain a <url href="https://www.619wreath.com/ula.html" visual="619wreath.com/ula.html">low-cost print version</url>.
     </p>
   </assemblage>
+
 </subsection>

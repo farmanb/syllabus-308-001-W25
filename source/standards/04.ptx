@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<subsection xml:id="eigentheory">
+<subsection xml:id="standard_group_4" label="standard_group_4">
   <title>Eigentheory (ET)</title>
-  <subsubsection xml:id="eigentheory_1">
+  <subsubsection xml:id="standard_group_4-1" label="standard_group_4-1">
     <title>Eigentheory 1</title>
-    <assemblage>
+    <assemblage xml:id="standard_group_4-1_can">
       <title>I can..</title>
       <p>
 	<ul>
@@ -21,9 +21,9 @@
     </assemblage>
   </subsubsection>
 
-  <subsubsection xml:id="eigentheory_2">
+  <subsubsection xml:id="standard_group_4-2" label="standard_group_4-2">
     <title>Eigentheory 2</title>
-    <assemblage>
+    <assemblage xml:id="standard_group_4-2_can">
       <title>I can..</title>
       <p>
 	<ul>
@@ -44,9 +44,9 @@
     </assemblage>
   </subsubsection>
 
-  <subsubsection xml:id="eigentheory_3">
+  <subsubsection xml:id="standard_group_4-3" label="standard_group_4-3">
     <title>Eigentheory 3</title>
-    <assemblage>
+    <assemblage xml:id="standard_group_4-3_can">
       <title>I can..</title>
       <p>
 	<ul>
